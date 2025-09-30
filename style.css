@@ -1,0 +1,273 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    width: 100%;
+    background-color: rgb(236, 236, 236);
+}
+
+.login{
+    width: 400px;
+    margin: 100px auto;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 1px 2px 12px #aaa;
+    background-color: rgb(72, 96, 212);
+    border-radius: 20px;
+    color: white;
+}
+
+form {
+    width: 95%;
+    font-family: Arial, sans-serif;
+    gap: 10px;
+}
+
+form input[type="text"]{
+    width: 98%;
+    padding: 8px;
+    margin-right: 20px;
+    padding: 8px;
+    border-radius: 15px;
+    border: none;
+    margin-top: 10px;
+}
+
+form label{
+    font-size: 18px;
+    margin-top: 20px;
+}
+
+form input[type="submit"]{
+    background-color: rgb(253, 253, 255);
+    width: 80px;
+    color: rgb(43, 33, 184);
+    font-weight: bold;
+    border-radius: 20px;
+    padding: 5px;
+    border: none;
+    box-shadow: 1px 2px 8px #aaa;
+    margin-top: 10px;
+}
+
+form input[type="submit"]:hover{
+    background-color: rgb(58, 43, 193);
+    cursor: pointer;
+    color: white;
+}
+
+form p{
+    margin-top: 15px;
+}
+
+form a{
+    color: white;
+    font-weight: bold;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+.main{
+    display: flex;
+    align-items: center;
+}
+
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    background-color: rgb(71, 97, 226);
+    color: white;
+}
+
+.nav-link{
+    margin-top: 15px;
+    gap: 65px;
+}
+
+.nav-link a{
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+    margin-left: 15px;
+}
+
+.film{
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    background-color: white;
+    box-shadow: 1px 1px 8px #6090ff;
+    border-radius: 20px;
+    gap: 10px;
+}
+
+.film img{
+    margin-top: 15px;
+    margin-bottom: 15px;
+    align-self: center;
+    border-radius: 10px;
+    width: 80%;
+    object-fit: cover;
+}
+
+.main{
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+}
+
+.info-film{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.info-det{
+    display: flex;
+    flex-direction: column;
+    color: rgb(47, 47, 47);
+    align-items: center;
+}
+
+.film button{
+    background-color: rgb(253, 253, 255);
+    width: 100%;
+    color: rgb(43, 33, 184);
+    font-weight: bold;
+    border-radius: 20px;
+    padding: 5px;
+    border: none;
+    box-shadow: 1px 2px 5px #aaa;
+    margin-top: 10px;
+}
+
+.film button:hover{
+    background-color: rgb(58, 43, 193);
+    cursor: pointer;
+    color: white;
+}
+
+.film button a{
+    text-decoration: none;
+    color: rgb(43, 33, 184);
+}
+
+.film button a:hover{
+    color: white;
+}
+
+.tambah {
+    background: #6090ff;
+    padding: 2rem;
+    border-radius: 15px;
+    margin: 2rem 0;
+    box-shadow: 0 10px 30px #6090ff;
+}
+
+.tambah h1 {
+    text-align: center;
+    color: #ffffff;
+    margin-bottom: 1.5rem;
+}
+
+.tambah form {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+    color: #ffffff;
+}
+
+input, select, textarea {
+    padding: 0.75rem;
+    border: 2px solid #ffffff;
+    border-radius: 8px;
+    font-size: 1rem;
+}
+
+textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+.radio-group {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+}
+
+.radio-group input[type="radio"] {
+    margin-right: 0.25rem;
+}
+
+button {
+    background-color: rgb(41, 115, 243);
+    color: white;
+    border: none;
+    padding: 20px;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+ 
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.main-add{
+    padding: 30px;
+}
+
+.list{
+    display: grid;
+    grid-gap: 30px;
+    grid-template-columns: auto auto auto auto auto;
+}
+
+.main-detail{
+    padding: 30px;
+    gap: 20px;
+}
+
+.det-film{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    padding: 20px;
+    background-color: white;
+    box-shadow: 1px 1px 8px #aaa;
+    border-radius: 20px;
+    gap: 20px;
+}
+
+.det-film img{
+    width: 1300px;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+.det-info{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    font-size: 18px;
+    padding: 10px;
+    justify-content: center;
+}
