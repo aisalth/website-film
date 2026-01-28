@@ -1,6 +1,10 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+
 *{
     margin: 0;
     padding: 0;
+    font-family: Poppins, sans-serif;
 }
 
 body{
@@ -8,15 +12,59 @@ body{
     background-color: rgb(236, 236, 236);
 }
 
+.login-regist{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
 .login{
-    width: 400px;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background: rgba(128, 128, 128, 0.3); 
+    backdrop-filter: blur(10px);
+    border-radius: 15px;
+    padding: 20px;
+    width: 500px;
     margin: 100px auto;
     border-radius: 10px;
     padding: 20px;
-    box-shadow: 1px 2px 12px #aaa;
-    background-color: rgb(72, 96, 212);
+    box-shadow: 1px 2px 12px #0c0a3f;
     border-radius: 20px;
     color: white;
+}
+
+.login form input[type="text"], .login form input[type="password"]{
+    width: 98%;
+    padding: 8px;
+    margin-right: 20px;
+    padding: 8px;
+    border: none;
+    margin-top: 10px;
+    background: transparent;
+}
+
+.login form input[type="text"]::placeholder, .login form input[type="password"]::placeholder{
+    color: white;
+}
+
+.login form input[type="text"]:focus, .login form input[type="password"]:focus{
+    outline: none;
+    color: white;
+}
+
+.input-group {
+    display: flex;
+    align-items: center;
+    position: relative;
+    margin-bottom: 15px;
+    border-bottom: 2px solid white;
 }
 
 form {
@@ -25,7 +73,7 @@ form {
     gap: 10px;
 }
 
-form input[type="text"]{
+.tambah input[type="text"]{
     width: 98%;
     padding: 8px;
     margin-right: 20px;
@@ -35,21 +83,21 @@ form input[type="text"]{
     margin-top: 10px;
 }
 
-form label{
+.tambah form label{
     font-size: 18px;
     margin-top: 20px;
 }
 
 form input[type="submit"]{
     background-color: rgb(253, 253, 255);
-    width: 80px;
+    width: 100%;
     color: rgb(43, 33, 184);
     font-weight: bold;
     border-radius: 20px;
     padding: 5px;
     border: none;
     box-shadow: 1px 2px 8px #aaa;
-    margin-top: 10px;
+    margin-top: 30px;
 }
 
 form input[type="submit"]:hover{
@@ -58,11 +106,11 @@ form input[type="submit"]:hover{
     color: white;
 }
 
-form p{
+.tambah form p{
     margin-top: 15px;
 }
 
-form a{
+.tambah form a{
     color: white;
     font-weight: bold;
 }
@@ -182,18 +230,18 @@ h1 {
     flex-direction: column;
 }
 
-.form-group {
+.tambah .form-group {
     display: flex;
     flex-direction: column;
 }
 
-label {
+.tambah label {
     font-weight: bold;
     margin-bottom: 0.5rem;
     color: #ffffff;
 }
 
-input, select, textarea {
+.tambah input, select, textarea {
     padding: 0.75rem;
     border: 2px solid #ffffff;
     border-radius: 8px;
