@@ -32,6 +32,7 @@
                         <p style="text-align: center; margin-top: 25px;">Belum punya akun? <a href="register.php" style="color: #d6d023ff; font-weight: bold; text-decoration: none;">Daftar</a></p>
                     </form>
                     
+                    <h1>coba coba aja nih</h1>
                     
                 </div>
             </div>
