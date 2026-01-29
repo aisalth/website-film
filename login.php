@@ -34,6 +34,7 @@
                     
                     <h2>Coba coba</h2>
                     <p>percobaan </p>
+                    <p>coba coba</p>
                 </div>
             </div>
         </div>
